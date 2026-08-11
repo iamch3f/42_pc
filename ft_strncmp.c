@@ -6,7 +6,21 @@
 /*   By: abdkaya@student.42istanbul.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/10 21:05:40 by abdkaya           #+#    #+#             */
-/*   Updated: 2026/08/10 21:05:41 by abdkaya          ###   ########.fr       */
+/*   Updated: 2026/08/10 22:00:02 by abdkaya          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
+{
+	int	i;
+	int r;
+
+	i = 0;
+	while (n > 0 && s1[i] == s2[i])
+	{
+		i++;
+		n--;
+	}
+	r = s1[i] - s2[i];
+	return (r)
+}
