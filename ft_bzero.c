@@ -6,11 +6,12 @@
 /*   By: abdkaya@student.42istanbul.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 05:16:49 by abdkaya           #+#    #+#             */
-/*   Updated: 2026/08/09 07:07:08 by abdkaya          ###   ########.fr       */
+/*   Updated: 2026/08/10 20:48:36 by abdkaya          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
 void	ft_bzero(void *s, size_t n)
 {
 	ft_memset(s, 0, n);
